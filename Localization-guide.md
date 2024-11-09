@@ -28,7 +28,7 @@ This tutorial covers item or talent localization. Localization enables defining 
 ```
 `Note: While it is easy to add new strings, be aware that the last entry needs the , omitted.`
 
-3. open the **blueprint** you want to localize inside a text editor
+3. open the **blueprint** you want to localize inside a text editor.<br>
 _This must be done inside a text editor, the Unity Editor does not display the required information we need to add localization._
 
 4. scroll to `m_DisplayName`
@@ -55,8 +55,8 @@ _This must be done inside a text editor, the Unity Editor does not display the r
 ## Other options
 Next to the DisplayName we also have
 
-A. Description
-B. FlavorText
+* Description 
+* FlavorText
 
 In order to set the Description and FlavorText follow the same steps 1 to 8, but change `m_DisplayName` to `m_Description` for the description or change `m_DisplayName` to `m_FlavorText` for the flavortext. 
 
